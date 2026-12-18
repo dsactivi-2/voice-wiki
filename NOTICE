@@ -1,0 +1,24 @@
+NOTICE
+======
+
+Dieses Repository enthaelt zwei Arten von Inhalten:
+
+1. Eigener Code und eigene Arbeitsmittel (MIT, siehe LICENSE)
+   - tools/sync.py, tools/voicewiki.py
+   - skills/voice-ai-wiki/SKILL.md
+   - prompts/voice-agent-prompt-checklist.md, prompts/stt-transcription-checklist.md
+   - README.md, AGENTS.md, package.json
+
+2. Fremdinhalte / Metadaten (NICHT unter der MIT-Lizenz)
+   - Die Inhalte der "Voice AI Wiki" stammen von Soniox (© Soniox), Quelle:
+     https://soniox.com/wiki  (Graph: https://soniox.com/wiki-graph.json).
+   - Eine Lizenz zur Weiterverbreitung wurde nicht gefunden; der Abruf stuetzt
+     sich auf die oeffentliche Quelle (robots.txt: Allow: /, ausser /preview/).
+   - Der Seiten-Volltext wird NICHT verteilt: data/pages/ ist gitignored und wird
+     lokal per tools/sync.py gezogen.
+   - data/wiki-graph.json bildet faktische Metadaten ab (Titel, Abschnitt,
+     Verlinkungen) des oeffentlich abrufbaren Endpunkts und dient als Index.
+
+Zitate und abgeleitete Arbeitsmittel nennen die jeweilige Quellseite
+(https://soniox.com/wiki/<id>). Bei Fragen zur Weiterverwendung der Wiki-Inhalte
+ist Soniox der Rechteinhaber.

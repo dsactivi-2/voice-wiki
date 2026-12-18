@@ -1,0 +1,15 @@
+{
+  "name": "voice-ai-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline-Snapshot der Soniox Voice AI Wiki (Konzeptgraph + 65 Seiten) mit Abfrage-Tooling und Prompt-Checklisten fuer Voice-Agent-Entwurf.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
