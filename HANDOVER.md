@@ -25,7 +25,7 @@ zu Fehlermodi beim Entwurf und **Prompting** von Voice-Agenten.
 | `skills/voice-ai-wiki/SKILL.md` + `package.json` | eigene Pi-Skill + Paket |
 | `prompts/voice-agent-prompt-checklist.md`, `prompts/stt-transcription-checklist.md` | abgeleitete Checklisten |
 | `.github/workflows/ci.yml`, `.github/dependabot.yml`, `SECURITY.md` | CI/Sicherheit |
-| `AGENTS.md`, `CLAUDE.md`, `README.md`, `LICENSE`, `NOTICE` | Anweisungen/Doku/Recht |
+| `AGENTS.md`, `CLAUDE.md`, `HANDOVER.md`, `README.md`, `SECURITY.md`, `LICENSE`, `NOTICE` | Anweisungen/Doku/Recht |
 
 ## Wichtige Entscheidungen
 1. **Fremdtext wird nicht versioniert** — `data/pages/` ist gitignored (Copyright/
@@ -38,7 +38,8 @@ zu Fehlermodi beim Entwurf und **Prompting** von Voice-Agenten.
 ## Wie man weitermacht
 ```bash
 python3 tools/sync.py                 # Quelle aktualisieren (dann data/* committen)
-ruff check tools/ && pip-audit && gitleaks git .   # Checks vor dem PR
+ruff check tools/ && pip-audit                        # Lint + Dependencies
+gitleaks git . && gitleaks dir .                      # Secret-Scan (Historie + Arbeitsverzeichnis)
 git switch -c meine-aenderung && git commit && git push -u origin HEAD
 gh pr create --fill && gh pr merge --squash         # main ist geschützt
 ```

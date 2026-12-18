@@ -37,6 +37,8 @@ data/wiki-graph.json Index (65 Knoten, 446 Kanten) - versioniert
 data/MANIFEST.json   Quelle, Abrufdatum, Zähler, Hashes
 data/pages/          Seiten-Volltext (lokal, gitignored)
 prompts/             abgeleitete Arbeitsmittel (z. B. Prompt-Checkliste)
+skills/voice-ai-wiki/  die Skill (Pi-Paket, package.json)
+.github/             CI (ci.yml) und Dependabot
 ```
 
 ## Nutzung
