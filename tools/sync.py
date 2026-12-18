@@ -25,7 +25,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,11 +48,11 @@ def get(url: str, timeout: int = 30) -> bytes:
 def html_to_text(raw: str) -> str:
     """Minimal HTML -> Markdown-ish text, keeping headings and list items."""
     s = raw
-    s = re.sub(r"<script.*?</script>", "", s, flags=re.S | re.I)
-    s = re.sub(r"<style.*?</style>", "", s, flags=re.S | re.I)
+    s = re.sub(r"<script.*?</script>", "", s, flags=re.DOTALL | re.IGNORECASE)
+    s = re.sub(r"<style.*?</style>", "", s, flags=re.DOTALL | re.IGNORECASE)
     # Prefer <main> when present, else <article>, else body.
     for tag in ("main", "article"):
-        m = re.search(rf"<{tag}[^>]*>(.*)</{tag}>", s, flags=re.S | re.I)
+        m = re.search(rf"<{tag}[^>]*>(.*)</{tag}>", s, flags=re.DOTALL | re.IGNORECASE)
         if m:
             s = m.group(1)
             break
@@ -60,12 +60,12 @@ def html_to_text(raw: str) -> str:
     for lvl in range(1, 4):
         s = re.sub(
             rf"<h{lvl}[^>]*>(.*?)</h{lvl}>",
-            lambda m: "\n" + "#" * lvl + " " + re.sub(r"<[^>]+>", "", m.group(1)).strip() + "\n",
+            lambda m, lvl=lvl: "\n" + "#" * lvl + " " + re.sub(r"<[^>]+>", "", m.group(1)).strip() + "\n",
             s,
-            flags=re.S | re.I,
+            flags=re.DOTALL | re.IGNORECASE,
         )
-    s = re.sub(r"<li[^>]*>(.*?)</li>", lambda m: "- " + m.group(1).strip() + "\n", s, flags=re.S | re.I)
-    s = re.sub(r"</(p|div|section|ul|ol|table|tr)>", "\n", s, flags=re.I)
+    s = re.sub(r"<li[^>]*>(.*?)</li>", lambda m: "- " + m.group(1).strip() + "\n", s, flags=re.DOTALL | re.IGNORECASE)
+    s = re.sub(r"</(p|div|section|ul|ol|table|tr)>", "\n", s, flags=re.IGNORECASE)
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s)
     s = re.sub(r"[ \t]+", " ", s)
@@ -95,7 +95,7 @@ def main() -> int:
     nodes = graph["nodes"]
     print(f"  nodes={len(nodes)} links={len(graph['links'])}")
 
-    fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    fetched_at = datetime.now(UTC).isoformat(timespec="seconds")
     manifest = {
         "source": {"graph": GRAPH_URL, "page_template": PAGE_URL, "wiki": f"{BASE}/wiki"},
         "fetched_at": fetched_at,

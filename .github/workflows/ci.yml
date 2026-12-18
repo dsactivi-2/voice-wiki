@@ -12,11 +12,11 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -25,7 +25,7 @@ jobs:
 
       - name: Ruff (lint)
         run: |
-          pip install --quiet ruff
+          pip install --quiet ruff==0.17.8
           ruff check tools/
 
       - name: pip-audit (dependency audit)
@@ -39,6 +39,6 @@ jobs:
           python tools/voicewiki.py list --section "Voice Agents" > /dev/null
 
       - name: gitleaks (secret scan)
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
