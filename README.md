@@ -10,6 +10,16 @@ Voice-Agenten — nachschlagen und zitieren ohne Netz.
 **Nicht Zweck:** keine API- oder Versions-Doku. Für exakte LiveKit-/Provider-Signaturen
 Context7 bzw. die LiveKit-Docs nutzen.
 
+## Repository
+
+Dieses Projekt gehört zu **diesem Repo**: <https://github.com/dsactivi-2/voice-wiki>
+(`dsactivi-2/voice-wiki`, **public**). Der lokale Ordner `~/voice-ai-wiki` ist das
+Arbeitsverzeichnis, `origin` zeigt auf das Repo.
+
+Weil das Repo öffentlich ist, wird der Seiten-Volltext (`data/pages/`, Fremdinhalt
+von Soniox) **bewusst nicht versioniert** — nur Index, Tooling und abgeleitete
+Arbeitsmittel werden gepusht.
+
 ## Quelle und Attribution
 
 - Wiki: <https://soniox.com/wiki> · Graph: <https://soniox.com/wiki/graph>

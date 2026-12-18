@@ -4,6 +4,10 @@ Lokaler Offline-Snapshot der Soniox „Voice AI Wiki" (Konzeptgraph + 65 Seiten)
 Zweck: Fachlichkeit und Fehlermodi für Voice-Agent-Entwurf und -Prompting.
 Gilt nur in diesem Verzeichnis; übergeordnete Regeln stehen in `/Users/activi/AGENTS.md`.
 
+**Repository:** `dsactivi-2/voice-wiki` (**public**) ist die Heimat dieses Projekts;
+`origin` = <https://github.com/dsactivi-2/voice-wiki>. Dieses Repo ist öffentlich —
+daher niemals Fremdtext (`data/pages/`) oder Secrets pushen.
+
 ## Was das ist (und was nicht)
 - **Ist:** nachschlagbarer Konzept-/Fehlermodi-Korpus, offline, mit Konzeptgraph.
 - **Ist nicht:** API-, Config- oder Versions-Doku. Für exakte LiveKit-/Provider-Signaturen
