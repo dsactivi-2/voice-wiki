@@ -15,6 +15,6 @@ Keine öffentlichen Issues für noch nicht behobene Schwachstellen.
 - Das Repo enthält **keine Secrets**; der Seiten-Volltext (`data/pages/`) wird
   nicht versioniert.
 - Aktiviert auf GitHub: Secret Scanning + Push Protection, Dependabot
-  (Alerts + Security Updates), CodeQL-Code-Scanning.
+  (Alerts + Security Updates + Version Updates), CodeQL-Code-Scanning.
 - Laufende Prüfungen in CI (`.github/workflows/ci.yml`): `ruff`,
   `pip-audit`, `gitleaks`, Python-Syntax und ein Offline-Smoke-Test.
