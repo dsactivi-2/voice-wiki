@@ -1,0 +1,272 @@
+{
+  "source": {
+    "graph": "https://soniox.com/wiki-graph.json",
+    "page_template": "https://soniox.com/wiki/{id}",
+    "wiki": "https://soniox.com/wiki"
+  },
+  "fetched_at": "2026-12-18T14:33:44+00:00",
+  "node_count": 65,
+  "link_count": 446,
+  "pages": {
+    "ai-dubbing": {
+      "path": "pages/ai-dubbing.md",
+      "sha256": "9240799c7801c43d1c382624cccbbe8ac4cd869b88c5417ca0b4b85bf52583e0"
+    },
+    "alphanumeric-transcription": {
+      "path": "pages/alphanumeric-transcription.md",
+      "sha256": "2f63d517fc74f7ffcaa97a51191ec0eef8cab46ada3010bd00b15a7901d83684"
+    },
+    "asr-hallucinations": {
+      "path": "pages/asr-hallucinations.md",
+      "sha256": "306810d232550a1ba4af6d8bf671b0821e7162ad2b9f81ee66b66d84ab90f777"
+    },
+    "audio-event-detection": {
+      "path": "pages/audio-event-detection.md",
+      "sha256": "281021b16b2a20428137dab3bbc4b96210eab17fbef35625f56d5089aafef744"
+    },
+    "audio-formats-speech-recognition": {
+      "path": "pages/audio-formats-speech-recognition.md",
+      "sha256": "e813abdc79f8016ff7c26910fa5534108ee0e952d4ecafbcf556c058698cad1d"
+    },
+    "audio-intelligence": {
+      "path": "pages/audio-intelligence.md",
+      "sha256": "0316320c89e0c9157d88f7814e16dd728032cc6962c9f2cd3c07234ad21f975a"
+    },
+    "audio-watermarking-deepfakes": {
+      "path": "pages/audio-watermarking-deepfakes.md",
+      "sha256": "16a73dd5ab1174886d7cbebd8377285484eceaff478915f56fb72d954fad36d3"
+    },
+    "beyond-wer": {
+      "path": "pages/beyond-wer.md",
+      "sha256": "5faafc2c25a94e154751855182450f8a5e0deea5092209fd72dba347c74b2d14"
+    },
+    "captions-subtitles-srt-vtt": {
+      "path": "pages/captions-subtitles-srt-vtt.md",
+      "sha256": "9a003071c4c7e29c501f60e00278622bdc0634ae0044b7ef087d400be3c79278"
+    },
+    "cascaded-vs-end-to-end-translation": {
+      "path": "pages/cascaded-vs-end-to-end-translation.md",
+      "sha256": "755c8f9d88a7eca5b732ab6c0ca824982bfc83e2e98c6457542464600653839c"
+    },
+    "code-switching-speech-recognition": {
+      "path": "pages/code-switching-speech-recognition.md",
+      "sha256": "d47d9ba923f619e6437d9865d6b77563c8b2f7923640ed838942d94be30cfc8b"
+    },
+    "confidence-scores": {
+      "path": "pages/confidence-scores.md",
+      "sha256": "8d8dad39b9ccc1fb0e9ee36ca3fff6e8166a79b67271e46220c9fc49fd4168bc"
+    },
+    "context-biasing": {
+      "path": "pages/context-biasing.md",
+      "sha256": "c5a458a1cf5f14bac6d2d93c63d5fc07b8b809229d65e90bb8e63325a94cd1a9"
+    },
+    "conversation-summarization": {
+      "path": "pages/conversation-summarization.md",
+      "sha256": "af7c40b8144143e1a9bca5b90dbf67dcfe3f3e2066362cf80f2a3e26f286043a"
+    },
+    "diarization-vs-speaker-identification": {
+      "path": "pages/diarization-vs-speaker-identification.md",
+      "sha256": "beb7a635166675f7eab76ffc2c5557b0aef27e0000a3c36cdaba1b5d155c60c1"
+    },
+    "endpoint-detection": {
+      "path": "pages/endpoint-detection.md",
+      "sha256": "b2f19af79d82826b9f1efdd0db2420595a29d2ecc523371f2fdaebeef2292828"
+    },
+    "evaluating-tts": {
+      "path": "pages/evaluating-tts.md",
+      "sha256": "5511d75aae420ab69785ff0228277c4a87ca9f55ae930bf257ca4f5a6cd8b259"
+    },
+    "glossary": {
+      "path": "pages/glossary.md",
+      "sha256": "386725e8ca3a56e8d6a37ac139438796cbbe4fb56e34a4179359454fc15f3fa8"
+    },
+    "history-of-speech-recognition": {
+      "path": "pages/history-of-speech-recognition.md",
+      "sha256": "15692fcad14237925ae4ff624205176850a664a798152c29961a7b3523e626d9"
+    },
+    "history-of-text-to-speech": {
+      "path": "pages/history-of-text-to-speech.md",
+      "sha256": "b6c7edd3ff9360ac2138fca708c3aa9328433883b81d7e4f30f40c31e2cd5f8f"
+    },
+    "how-neural-tts-works": {
+      "path": "pages/how-neural-tts-works.md",
+      "sha256": "2440ab224ffae0a8e6054a7e777bcda8cdc60d681663fc23a3a0feb4b59aab6a"
+    },
+    "how-speech-to-text-works": {
+      "path": "pages/how-speech-to-text-works.md",
+      "sha256": "08989ec45d1ede5adc806d0ce4eeaa70a4536a570f1ce3fd538449890e705734"
+    },
+    "inverse-text-normalization": {
+      "path": "pages/inverse-text-normalization.md",
+      "sha256": "2d6ed59ddaf84c5df6831503b9e1c167409c00f60fe51b36910f6bb2b5553750"
+    },
+    "keyword-spotting-wake-words": {
+      "path": "pages/keyword-spotting-wake-words.md",
+      "sha256": "1dae9ac8006bb8ca68eab8aac67938d5816b8a5443be5cc5f046e2e1c20e3127"
+    },
+    "language-identification": {
+      "path": "pages/language-identification.md",
+      "sha256": "764d37e4e75ccc8f3173479a926beac8654ebb4b8308fc39d7c3ec6caf9a6d25"
+    },
+    "multilingual-speech-ai": {
+      "path": "pages/multilingual-speech-ai.md",
+      "sha256": "9394d7adcdb4369f4adbc8ec65938b9a07642d7c77d40405c836865501899b09"
+    },
+    "multilingual-tts": {
+      "path": "pages/multilingual-tts.md",
+      "sha256": "0190ebd62ce02f00fdb2301996f1af900313b52e4b4b756d4ce1dee2df8fc1e6"
+    },
+    "multilingual-voice-agents": {
+      "path": "pages/multilingual-voice-agents.md",
+      "sha256": "d2a90a6fdaa8f6a80cd57e8132539c42a618fb06e0ec18d809eab0fcef6d5fce"
+    },
+    "noisy-audio-transcription": {
+      "path": "pages/noisy-audio-transcription.md",
+      "sha256": "b6d887753044cb71b08aacc4903a746ddf10047730435b099d0dfe42f2a9f099"
+    },
+    "one-way-vs-two-way-translation": {
+      "path": "pages/one-way-vs-two-way-translation.md",
+      "sha256": "9bd6de52b4767eec8e1008eaf23a645192a56b0284bc6c00e4b7221302bdb6bc"
+    },
+    "partial-vs-final-results": {
+      "path": "pages/partial-vs-final-results.md",
+      "sha256": "174daeb42d025004d589603d50e3c08b8adfbd7db5e2ae5e1f13c49e22880d56"
+    },
+    "pii-redaction": {
+      "path": "pages/pii-redaction.md",
+      "sha256": "267c01b890a224ecac85809e983beddc3e2b3c26907b1e4436105ccab0b7ab5a"
+    },
+    "pronunciation-control-ssml": {
+      "path": "pages/pronunciation-control-ssml.md",
+      "sha256": "d09af69a7db3fcb98340f0e77e237619960aa27c74f16a81dc9d91f3a7a95a85"
+    },
+    "prosody": {
+      "path": "pages/prosody.md",
+      "sha256": "d59e27a998daaec66975d4ba0e1d939c863b0f6ecd85b0e4a902e59aa159b8e1"
+    },
+    "real-time-speech-translation": {
+      "path": "pages/real-time-speech-translation.md",
+      "sha256": "94297a9c4e1a6d4ff45ee7ebd7fcd14ecfc0b3b7b51e791b30b7227e345a1f86"
+    },
+    "real-time-vs-async-transcription": {
+      "path": "pages/real-time-vs-async-transcription.md",
+      "sha256": "ec22438fc02c67536023f9f8489002fc421e720cdc1d5b4728d8cc3e0fb3c131"
+    },
+    "speaker-diarization": {
+      "path": "pages/speaker-diarization.md",
+      "sha256": "545896c663a66d1f7a14aa0efd60b3a0bacb6a805d136ac8136ed1b685f0bbae"
+    },
+    "speech-recognition-vs-voice-recognition": {
+      "path": "pages/speech-recognition-vs-voice-recognition.md",
+      "sha256": "6a0803e0d44e620a0f56c20c8b4bd887d057e4e1cfa59f31f08176dc1314f69c"
+    },
+    "speech-sentiment-analysis": {
+      "path": "pages/speech-sentiment-analysis.md",
+      "sha256": "d47c3f88560859d8d0ccc9981e64b4da56971f0f9c4f0bb50274bd10c15ccf8e"
+    },
+    "speech-to-speech-models-vs-pipelines": {
+      "path": "pages/speech-to-speech-models-vs-pipelines.md",
+      "sha256": "cbdaf8736dab0f6433aff5795055e428b6e8ce51fee28626cedbea2ac6770b00"
+    },
+    "speech-to-speech-translation": {
+      "path": "pages/speech-to-speech-translation.md",
+      "sha256": "05b08954ab4236499cf71f5b5dbb19b36b4977aedbabdf136c1149e824069ddc"
+    },
+    "speech-to-text-latency": {
+      "path": "pages/speech-to-text-latency.md",
+      "sha256": "0536d785d337b1df7b260dfd945908542feb4aff33b2f567c4ed47b8dfdea39a"
+    },
+    "streaming-speech-recognition": {
+      "path": "pages/streaming-speech-recognition.md",
+      "sha256": "e87befbdf6dd1b8a4027318609194ceaa371878c29910a8a1b52b4b111c33fba"
+    },
+    "streaming-tts": {
+      "path": "pages/streaming-tts.md",
+      "sha256": "07f4041798657a44c26ba3d1d5c20873f671c07f245f6a407736609dc0fa232e"
+    },
+    "telephony-transcription": {
+      "path": "pages/telephony-transcription.md",
+      "sha256": "28fda6db9094c56db43d0154949eee94ec3d57ed7067c2c2ba2626b7d8282262"
+    },
+    "testing-voice-agents": {
+      "path": "pages/testing-voice-agents.md",
+      "sha256": "4728e2a2b6cb836b19656e217ab7f8edeb9beaa0afe941d81e8ee73bdb97d7e9"
+    },
+    "timestamps-forced-alignment": {
+      "path": "pages/timestamps-forced-alignment.md",
+      "sha256": "5969d7984abdfa98877a94ced1238e69a9a2b98391e2a049cee5d62e70f3c35f"
+    },
+    "tts-audio-formats": {
+      "path": "pages/tts-audio-formats.md",
+      "sha256": "6a01abe99a1570fcf3dca0c7aa99d91843d192029eebe4cd1f3ff03a2419d8c9"
+    },
+    "tts-voices": {
+      "path": "pages/tts-voices.md",
+      "sha256": "f106e7a0d340f442ee411795d6168e4d75c4385180b2ef97dd185d7619fe1fc3"
+    },
+    "turn-taking-barge-in": {
+      "path": "pages/turn-taking-barge-in.md",
+      "sha256": "1b3cfc8915f1280569ec12126e21e3660c48388bdd300a85a3cca66c86f70c79"
+    },
+    "vad-vs-endpointing-vs-turn-detection": {
+      "path": "pages/vad-vs-endpointing-vs-turn-detection.md",
+      "sha256": "24480b1ab279e2989741be7f37369e766936df5ac5e1b3b8cc35c2f49240011c"
+    },
+    "voice-activity-detection": {
+      "path": "pages/voice-activity-detection.md",
+      "sha256": "4f4845329e40d6a784f6ef3e0b3bffce934c684398f503210f54e9914dc7764e"
+    },
+    "voice-agent-architecture": {
+      "path": "pages/voice-agent-architecture.md",
+      "sha256": "b6f3e302861ed421161bb76b54373984ecfaf6367ba66bab6bcdb12c694a8d7a"
+    },
+    "voice-agent-frameworks": {
+      "path": "pages/voice-agent-frameworks.md",
+      "sha256": "e457598083f509ac483e30e9c71ccd877b38a10e69f090347bb7a537e9bbd622"
+    },
+    "voice-agent-latency-budget": {
+      "path": "pages/voice-agent-latency-budget.md",
+      "sha256": "fe30b57b3999aaeab7ccb5f1328223ab80c951d002cb6b3d0d14db5eeec2e130"
+    },
+    "voice-agent-tool-calling": {
+      "path": "pages/voice-agent-tool-calling.md",
+      "sha256": "befa7c63f9cf69d73887e4feff76078bf747b46a4a5cd6e51f9863fe2f096085"
+    },
+    "voice-agents-telephony": {
+      "path": "pages/voice-agents-telephony.md",
+      "sha256": "7241470c2dad6a948cf40da1d488b630895ddaeef36c3abae80cfeb527b9dab3"
+    },
+    "voice-ai-vs-speech-ai": {
+      "path": "pages/voice-ai-vs-speech-ai.md",
+      "sha256": "05cf53b954e4a1ecc8dc86e7c20176b3b757ac59d2024bb5c920ba71ca5f2c05"
+    },
+    "voice-cloning": {
+      "path": "pages/voice-cloning.md",
+      "sha256": "ee80efb45a5e3cc91fb76e04c98068d6b1c0efd1d8243f32df9badbb2af0b8f6"
+    },
+    "what-is-a-voice-agent": {
+      "path": "pages/what-is-a-voice-agent.md",
+      "sha256": "ff775fcebee4ac3d99c725e6e9450d36f8d4be2579594e8f76ad5e627660a15e"
+    },
+    "what-is-speech-recognition": {
+      "path": "pages/what-is-speech-recognition.md",
+      "sha256": "05a1cb9b67cfd382a052d2d866b31fa2b6cec1a09d493633443f34efa3517701"
+    },
+    "what-is-speech-translation": {
+      "path": "pages/what-is-speech-translation.md",
+      "sha256": "4963b6e9437e4ea343ec575eb0b8249c375e74a266da3129d7a2aac36fa5423e"
+    },
+    "what-is-text-to-speech": {
+      "path": "pages/what-is-text-to-speech.md",
+      "sha256": "801d04870f6a63b1584835cb34b682bf07a8e33b40122f0d0b98c1cf57928ee4"
+    },
+    "what-is-voice-ai": {
+      "path": "pages/what-is-voice-ai.md",
+      "sha256": "4681fbf14645f03561d0e749fe10c62e2493213f6d4c64260a5e3159e9255d9b"
+    },
+    "word-error-rate": {
+      "path": "pages/word-error-rate.md",
+      "sha256": "d26441916e8d6e272a4b23d0af5f973ee21dbeb6913a465dfa851f95bc38841a"
+    }
+  }
+}

@@ -1,0 +1,3137 @@
+{
+  "nodes": [
+    {
+      "id": "ai-dubbing",
+      "title": "AI dubbing",
+      "section": "Speech Translation",
+      "archetype": "Case file",
+      "degree": 6
+    },
+    {
+      "id": "alphanumeric-transcription",
+      "title": "Alphanumerics in speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 12
+    },
+    {
+      "id": "asr-hallucinations",
+      "title": "Hallucinations in speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 10
+    },
+    {
+      "id": "audio-event-detection",
+      "title": "Audio event detection",
+      "section": "Audio Intelligence",
+      "archetype": "Field notes",
+      "degree": 5
+    },
+    {
+      "id": "audio-formats-speech-recognition",
+      "title": "Audio formats for speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 9
+    },
+    {
+      "id": "audio-intelligence",
+      "title": "What is audio intelligence?",
+      "section": "Audio Intelligence",
+      "archetype": "Lecture",
+      "degree": 12
+    },
+    {
+      "id": "audio-watermarking-deepfakes",
+      "title": "Audio watermarking and deepfakes",
+      "section": "Text-to-Speech",
+      "archetype": "Field notes",
+      "degree": 6
+    },
+    {
+      "id": "beyond-wer",
+      "title": "Speech recognition evaluation beyond WER",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 12
+    },
+    {
+      "id": "captions-subtitles-srt-vtt",
+      "title": "Captions and subtitles: SRT, VTT, and timing",
+      "section": "Speech-to-Text",
+      "archetype": "Walkthrough",
+      "degree": 6
+    },
+    {
+      "id": "cascaded-vs-end-to-end-translation",
+      "title": "Cascaded vs end-to-end translation",
+      "section": "Speech Translation",
+      "archetype": "Disambiguation",
+      "degree": 7
+    },
+    {
+      "id": "code-switching-speech-recognition",
+      "title": "Code-switching",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 8
+    },
+    {
+      "id": "confidence-scores",
+      "title": "Confidence scores in speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 10
+    },
+    {
+      "id": "context-biasing",
+      "title": "Custom vocabulary and context biasing",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 10
+    },
+    {
+      "id": "conversation-summarization",
+      "title": "Conversation summarization",
+      "section": "Audio Intelligence",
+      "archetype": "Walkthrough",
+      "degree": 10
+    },
+    {
+      "id": "diarization-vs-speaker-identification",
+      "title": "Diarization vs identification vs verification",
+      "section": "Speech-to-Text",
+      "archetype": "Disambiguation",
+      "degree": 7
+    },
+    {
+      "id": "endpoint-detection",
+      "title": "What is endpoint detection?",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 15
+    },
+    {
+      "id": "evaluating-tts",
+      "title": "How TTS quality is evaluated",
+      "section": "Text-to-Speech",
+      "archetype": "Lecture",
+      "degree": 12
+    },
+    {
+      "id": "glossary",
+      "title": "Voice AI glossary",
+      "section": "Glossary",
+      "archetype": "Reference",
+      "degree": 34
+    },
+    {
+      "id": "history-of-speech-recognition",
+      "title": "A brief history of speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Case file",
+      "degree": 6
+    },
+    {
+      "id": "history-of-text-to-speech",
+      "title": "A brief history of text-to-speech",
+      "section": "Text-to-Speech",
+      "archetype": "Case file",
+      "degree": 7
+    },
+    {
+      "id": "how-neural-tts-works",
+      "title": "How neural text-to-speech works",
+      "section": "Text-to-Speech",
+      "archetype": "Walkthrough",
+      "degree": 13
+    },
+    {
+      "id": "how-speech-to-text-works",
+      "title": "How speech-to-text works",
+      "section": "Speech-to-Text",
+      "archetype": "Walkthrough",
+      "degree": 12
+    },
+    {
+      "id": "inverse-text-normalization",
+      "title": "Punctuation, capitalization, and ITN",
+      "section": "Speech-to-Text",
+      "archetype": "Walkthrough",
+      "degree": 8
+    },
+    {
+      "id": "keyword-spotting-wake-words",
+      "title": "Keyword spotting and wake words",
+      "section": "Audio Intelligence",
+      "archetype": "Lecture",
+      "degree": 7
+    },
+    {
+      "id": "language-identification",
+      "title": "Spoken language identification",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 10
+    },
+    {
+      "id": "multilingual-speech-ai",
+      "title": "Multilingual speech AI",
+      "section": "Foundations",
+      "archetype": "Field notes",
+      "degree": 8
+    },
+    {
+      "id": "multilingual-tts",
+      "title": "Multilingual TTS and language mixing",
+      "section": "Text-to-Speech",
+      "archetype": "Field notes",
+      "degree": 9
+    },
+    {
+      "id": "multilingual-voice-agents",
+      "title": "Multilingual voice agents",
+      "section": "Voice Agents",
+      "archetype": "Field notes",
+      "degree": 7
+    },
+    {
+      "id": "noisy-audio-transcription",
+      "title": "Transcribing noisy audio",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 8
+    },
+    {
+      "id": "one-way-vs-two-way-translation",
+      "title": "One-way vs two-way translation",
+      "section": "Speech Translation",
+      "archetype": "Lecture",
+      "degree": 7
+    },
+    {
+      "id": "partial-vs-final-results",
+      "title": "Partial vs final results",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 19
+    },
+    {
+      "id": "pii-redaction",
+      "title": "PII redaction in transcripts",
+      "section": "Audio Intelligence",
+      "archetype": "Walkthrough",
+      "degree": 7
+    },
+    {
+      "id": "pronunciation-control-ssml",
+      "title": "Controlling pronunciation in TTS",
+      "section": "Text-to-Speech",
+      "archetype": "Walkthrough",
+      "degree": 8
+    },
+    {
+      "id": "prosody",
+      "title": "Prosody",
+      "section": "Text-to-Speech",
+      "archetype": "Field notes",
+      "degree": 13
+    },
+    {
+      "id": "real-time-speech-translation",
+      "title": "Real-time speech translation",
+      "section": "Speech Translation",
+      "archetype": "Lecture",
+      "degree": 7
+    },
+    {
+      "id": "real-time-vs-async-transcription",
+      "title": "Real-time vs async transcription",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 6
+    },
+    {
+      "id": "speaker-diarization",
+      "title": "What is speaker diarization?",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 11
+    },
+    {
+      "id": "speech-recognition-vs-voice-recognition",
+      "title": "Speech recognition vs voice recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Disambiguation",
+      "degree": 6
+    },
+    {
+      "id": "speech-sentiment-analysis",
+      "title": "Sentiment analysis on speech",
+      "section": "Audio Intelligence",
+      "archetype": "Disambiguation",
+      "degree": 5
+    },
+    {
+      "id": "speech-to-speech-models-vs-pipelines",
+      "title": "Speech-to-speech models vs pipelines",
+      "section": "Voice Agents",
+      "archetype": "Disambiguation",
+      "degree": 10
+    },
+    {
+      "id": "speech-to-speech-translation",
+      "title": "Speech-to-speech translation",
+      "section": "Speech Translation",
+      "archetype": "Walkthrough",
+      "degree": 12
+    },
+    {
+      "id": "speech-to-text-latency",
+      "title": "Speech-to-text latency",
+      "section": "Speech-to-Text",
+      "archetype": "Case file",
+      "degree": 6
+    },
+    {
+      "id": "streaming-speech-recognition",
+      "title": "Streaming speech recognition",
+      "section": "Speech-to-Text",
+      "archetype": "Walkthrough",
+      "degree": 18
+    },
+    {
+      "id": "streaming-tts",
+      "title": "Streaming TTS",
+      "section": "Text-to-Speech",
+      "archetype": "Lecture",
+      "degree": 13
+    },
+    {
+      "id": "telephony-transcription",
+      "title": "Telephony transcription",
+      "section": "Speech-to-Text",
+      "archetype": "Field notes",
+      "degree": 9
+    },
+    {
+      "id": "testing-voice-agents",
+      "title": "Testing voice agents",
+      "section": "Voice Agents",
+      "archetype": "Walkthrough",
+      "degree": 10
+    },
+    {
+      "id": "timestamps-forced-alignment",
+      "title": "Word timestamps and forced alignment",
+      "section": "Speech-to-Text",
+      "archetype": "Walkthrough",
+      "degree": 11
+    },
+    {
+      "id": "tts-audio-formats",
+      "title": "TTS audio formats and sample rates",
+      "section": "Text-to-Speech",
+      "archetype": "Disambiguation",
+      "degree": 5
+    },
+    {
+      "id": "tts-voices",
+      "title": "TTS voice creation and evaluation",
+      "section": "Text-to-Speech",
+      "archetype": "Lecture",
+      "degree": 13
+    },
+    {
+      "id": "turn-taking-barge-in",
+      "title": "Turn-taking and barge-in",
+      "section": "Voice Agents",
+      "archetype": "Field notes",
+      "degree": 14
+    },
+    {
+      "id": "vad-vs-endpointing-vs-turn-detection",
+      "title": "VAD vs endpoint detection vs turn detection",
+      "section": "Speech-to-Text",
+      "archetype": "Disambiguation",
+      "degree": 7
+    },
+    {
+      "id": "voice-activity-detection",
+      "title": "What is voice activity detection (VAD)?",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 13
+    },
+    {
+      "id": "voice-agent-architecture",
+      "title": "Voice agent architecture",
+      "section": "Voice Agents",
+      "archetype": "Walkthrough",
+      "degree": 17
+    },
+    {
+      "id": "voice-agent-frameworks",
+      "title": "Voice agent frameworks",
+      "section": "Voice Agents",
+      "archetype": "Lecture",
+      "degree": 10
+    },
+    {
+      "id": "voice-agent-latency-budget",
+      "title": "Voice agent latency budget",
+      "section": "Voice Agents",
+      "archetype": "Case file",
+      "degree": 15
+    },
+    {
+      "id": "voice-agent-tool-calling",
+      "title": "Tool calling in voice agents",
+      "section": "Voice Agents",
+      "archetype": "Walkthrough",
+      "degree": 8
+    },
+    {
+      "id": "voice-agents-telephony",
+      "title": "Voice agents on the phone",
+      "section": "Voice Agents",
+      "archetype": "Lecture",
+      "degree": 10
+    },
+    {
+      "id": "voice-ai-vs-speech-ai",
+      "title": "Voice AI vs speech AI vs conversational AI",
+      "section": "Foundations",
+      "archetype": "Disambiguation",
+      "degree": 6
+    },
+    {
+      "id": "voice-cloning",
+      "title": "What is voice cloning?",
+      "section": "Text-to-Speech",
+      "archetype": "Case file",
+      "degree": 10
+    },
+    {
+      "id": "what-is-a-voice-agent",
+      "title": "What is a voice agent?",
+      "section": "Voice Agents",
+      "archetype": "Lecture",
+      "degree": 20
+    },
+    {
+      "id": "what-is-speech-recognition",
+      "title": "What is speech recognition?",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 24
+    },
+    {
+      "id": "what-is-speech-translation",
+      "title": "Speech translation",
+      "section": "Speech Translation",
+      "archetype": "Case file",
+      "degree": 5
+    },
+    {
+      "id": "what-is-text-to-speech",
+      "title": "What is text-to-speech?",
+      "section": "Text-to-Speech",
+      "archetype": "Lecture",
+      "degree": 16
+    },
+    {
+      "id": "what-is-voice-ai",
+      "title": "What is voice AI?",
+      "section": "Foundations",
+      "archetype": "Lecture",
+      "degree": 12
+    },
+    {
+      "id": "word-error-rate",
+      "title": "What is Word Error Rate (WER)?",
+      "section": "Speech-to-Text",
+      "archetype": "Lecture",
+      "degree": 11
+    }
+  ],
+  "links": [
+    {
+      "source": "ai-dubbing",
+      "target": "speech-to-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "ai-dubbing",
+      "target": "voice-cloning",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "ai-dubbing",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "ai-dubbing",
+      "target": "audio-watermarking-deepfakes",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "ai-dubbing",
+      "target": "multilingual-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "alphanumeric-transcription",
+      "target": "inverse-text-normalization",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "alphanumeric-transcription",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "alphanumeric-transcription",
+      "target": "beyond-wer",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "alphanumeric-transcription",
+      "target": "context-biasing",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "asr-hallucinations",
+      "target": "confidence-scores",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "asr-hallucinations",
+      "target": "word-error-rate",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "asr-hallucinations",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "asr-hallucinations",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "asr-hallucinations",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-event-detection",
+      "target": "audio-intelligence",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "audio-event-detection",
+      "target": "noisy-audio-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-event-detection",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-event-detection",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-event-detection",
+      "target": "keyword-spotting-wake-words",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-formats-speech-recognition",
+      "target": "telephony-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-formats-speech-recognition",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-formats-speech-recognition",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-formats-speech-recognition",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-formats-speech-recognition",
+      "target": "tts-audio-formats",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "timestamps-forced-alignment",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "speaker-diarization",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "confidence-scores",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "prosody",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "asr-hallucinations",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "beyond-wer",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "conversation-summarization",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "speech-sentiment-analysis",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "pii-redaction",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "keyword-spotting-wake-words",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-intelligence",
+      "target": "audio-event-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "audio-watermarking-deepfakes",
+      "target": "voice-cloning",
+      "weight": 4,
+      "related": true
+    },
+    {
+      "source": "audio-watermarking-deepfakes",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-watermarking-deepfakes",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "audio-watermarking-deepfakes",
+      "target": "evaluating-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "beyond-wer",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "beyond-wer",
+      "target": "alphanumeric-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "beyond-wer",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "beyond-wer",
+      "target": "inverse-text-normalization",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "beyond-wer",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "beyond-wer",
+      "target": "confidence-scores",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "captions-subtitles-srt-vtt",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "captions-subtitles-srt-vtt",
+      "target": "streaming-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "captions-subtitles-srt-vtt",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "captions-subtitles-srt-vtt",
+      "target": "inverse-text-normalization",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "captions-subtitles-srt-vtt",
+      "target": "real-time-vs-async-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "prosody",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "what-is-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "real-time-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "speech-to-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "one-way-vs-two-way-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "cascaded-vs-end-to-end-translation",
+      "target": "how-speech-to-text-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "code-switching-speech-recognition",
+      "target": "context-biasing",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "code-switching-speech-recognition",
+      "target": "language-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "code-switching-speech-recognition",
+      "target": "multilingual-speech-ai",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "code-switching-speech-recognition",
+      "target": "multilingual-voice-agents",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "code-switching-speech-recognition",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "confidence-scores",
+      "target": "alphanumeric-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "confidence-scores",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "confidence-scores",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "confidence-scores",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "confidence-scores",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "context-biasing",
+      "target": "alphanumeric-transcription",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "context-biasing",
+      "target": "language-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "context-biasing",
+      "target": "beyond-wer",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "context-biasing",
+      "target": "code-switching-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "context-biasing",
+      "target": "multilingual-speech-ai",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "alphanumeric-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "audio-intelligence",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "conversation-summarization",
+      "target": "pii-redaction",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "diarization-vs-speaker-identification",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "diarization-vs-speaker-identification",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "diarization-vs-speaker-identification",
+      "target": "language-identification",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "diarization-vs-speaker-identification",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "diarization-vs-speaker-identification",
+      "target": "pii-redaction",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "vad-vs-endpointing-vs-turn-detection",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "endpoint-detection",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "tts-voices",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "pronunciation-control-ssml",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "word-error-rate",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "prosody",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "evaluating-tts",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "glossary",
+      "target": "how-speech-to-text-works",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "alphanumeric-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "what-is-speech-recognition",
+      "weight": 3,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "code-switching-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "confidence-scores",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "context-biasing",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "speaker-diarization",
+      "weight": 3,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "timestamps-forced-alignment",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "how-neural-tts-works",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "asr-hallucinations",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "inverse-text-normalization",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "keyword-spotting-wake-words",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "language-identification",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "speech-to-text-latency",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "evaluating-tts",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "telephony-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "audio-formats-speech-recognition",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "prosody",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "voice-agents-telephony",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "diarization-vs-speaker-identification",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "captions-subtitles-srt-vtt",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "pronunciation-control-ssml",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "streaming-speech-recognition",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "streaming-tts",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "vad-vs-endpointing-vs-turn-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "voice-activity-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "glossary",
+      "target": "word-error-rate",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "history-of-speech-recognition",
+      "target": "how-speech-to-text-works",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "history-of-speech-recognition",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "history-of-speech-recognition",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "history-of-speech-recognition",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "history-of-speech-recognition",
+      "target": "what-is-voice-ai",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "tts-voices",
+      "weight": 5,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "audio-watermarking-deepfakes",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "prosody",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "history-of-text-to-speech",
+      "target": "history-of-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "how-speech-to-text-works",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "what-is-text-to-speech",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "tts-voices",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-neural-tts-works",
+      "target": "history-of-text-to-speech",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "audio-formats-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "streaming-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "confidence-scores",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "how-speech-to-text-works",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "context-biasing",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "alphanumeric-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "captions-subtitles-srt-vtt",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "inverse-text-normalization",
+      "target": "beyond-wer",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "keyword-spotting-wake-words",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "keyword-spotting-wake-words",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "keyword-spotting-wake-words",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "keyword-spotting-wake-words",
+      "target": "context-biasing",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "keyword-spotting-wake-words",
+      "target": "audio-intelligence",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "language-identification",
+      "target": "code-switching-speech-recognition",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "language-identification",
+      "target": "context-biasing",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "language-identification",
+      "target": "multilingual-speech-ai",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "language-identification",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "language-identification",
+      "target": "how-speech-to-text-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "code-switching-speech-recognition",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "language-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "multilingual-voice-agents",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "multilingual-speech-ai",
+      "target": "multilingual-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "pronunciation-control-ssml",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "code-switching-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "tts-voices",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-tts",
+      "target": "multilingual-speech-ai",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "language-identification",
+      "weight": 4,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "multilingual-tts",
+      "weight": 6,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "code-switching-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "voice-agent-architecture",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "multilingual-speech-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "multilingual-voice-agents",
+      "target": "testing-voice-agents",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "noisy-audio-transcription",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "noisy-audio-transcription",
+      "target": "audio-formats-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "noisy-audio-transcription",
+      "target": "voice-activity-detection",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "noisy-audio-transcription",
+      "target": "telephony-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "ai-dubbing",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "language-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "endpoint-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "what-is-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "real-time-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "one-way-vs-two-way-translation",
+      "target": "speech-to-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "confidence-scores",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "voice-agent-latency-budget",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "partial-vs-final-results",
+      "target": "real-time-vs-async-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "pii-redaction",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "pii-redaction",
+      "target": "alphanumeric-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "pii-redaction",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "pii-redaction",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "pii-redaction",
+      "target": "audio-intelligence",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "pii-redaction",
+      "target": "conversation-summarization",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "pronunciation-control-ssml",
+      "target": "how-neural-tts-works",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "pronunciation-control-ssml",
+      "target": "alphanumeric-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "pronunciation-control-ssml",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "pronunciation-control-ssml",
+      "target": "multilingual-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "pronunciation-control-ssml",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "prosody",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "prosody",
+      "target": "pronunciation-control-ssml",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "prosody",
+      "target": "evaluating-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "prosody",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "prosody",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "partial-vs-final-results",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "what-is-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "cascaded-vs-end-to-end-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "speech-to-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "streaming-tts",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "real-time-speech-translation",
+      "target": "one-way-vs-two-way-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "real-time-vs-async-transcription",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "real-time-vs-async-transcription",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "real-time-vs-async-transcription",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "real-time-vs-async-transcription",
+      "target": "speech-to-text-latency",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "diarization-vs-speaker-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "timestamps-forced-alignment",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "noisy-audio-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "telephony-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speaker-diarization",
+      "target": "conversation-summarization",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "word-error-rate",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "diarization-vs-speaker-identification",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "what-is-voice-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-recognition-vs-voice-recognition",
+      "target": "voice-ai-vs-speech-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-sentiment-analysis",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-sentiment-analysis",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-sentiment-analysis",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-sentiment-analysis",
+      "target": "audio-intelligence",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-sentiment-analysis",
+      "target": "conversation-summarization",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "voice-agent-architecture",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "turn-taking-barge-in",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "voice-agent-tool-calling",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-models-vs-pipelines",
+      "target": "cascaded-vs-end-to-end-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "real-time-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "cascaded-vs-end-to-end-translation",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "prosody",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "ai-dubbing",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "speech-to-speech-translation",
+      "target": "what-is-speech-translation",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "speech-to-text-latency",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-text-latency",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-text-latency",
+      "target": "streaming-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "speech-to-text-latency",
+      "target": "real-time-vs-async-transcription",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "speech-to-text-latency",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "language-identification",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "context-biasing",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "partial-vs-final-results",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "real-time-vs-async-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-speech-recognition",
+      "target": "speech-to-text-latency",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "tts-voices",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "streaming-tts",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "audio-formats-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "voice-activity-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "endpoint-detection",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "voice-agents-telephony",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "telephony-transcription",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "beyond-wer",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "evaluating-tts",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "voice-agents-telephony",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "turn-taking-barge-in",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "voice-agent-tool-calling",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "testing-voice-agents",
+      "target": "voice-agent-architecture",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "timestamps-forced-alignment",
+      "target": "confidence-scores",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "timestamps-forced-alignment",
+      "target": "captions-subtitles-srt-vtt",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "timestamps-forced-alignment",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "timestamps-forced-alignment",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "timestamps-forced-alignment",
+      "target": "how-speech-to-text-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-audio-formats",
+      "target": "audio-formats-speech-recognition",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "tts-audio-formats",
+      "target": "voice-agents-telephony",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "tts-audio-formats",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "tts-audio-formats",
+      "target": "how-neural-tts-works",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-audio-formats",
+      "target": "telephony-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-voices",
+      "target": "audio-watermarking-deepfakes",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "tts-voices",
+      "target": "voice-agent-latency-budget",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "tts-voices",
+      "target": "prosody",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-voices",
+      "target": "streaming-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-voices",
+      "target": "voice-cloning",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-voices",
+      "target": "evaluating-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "tts-voices",
+      "target": "multilingual-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "endpoint-detection",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "alphanumeric-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "streaming-tts",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "voice-agents-telephony",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "vad-vs-endpointing-vs-turn-detection",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "turn-taking-barge-in",
+      "target": "voice-agent-architecture",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "voice-activity-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "voice-agent-latency-budget",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "vad-vs-endpointing-vs-turn-detection",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-activity-detection",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-activity-detection",
+      "target": "vad-vs-endpointing-vs-turn-detection",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "voice-activity-detection",
+      "target": "turn-taking-barge-in",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-activity-detection",
+      "target": "noisy-audio-transcription",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-activity-detection",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "voice-agents-telephony",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "audio-formats-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "streaming-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "endpoint-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "voice-activity-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "voice-agent-frameworks",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "voice-agent-tool-calling",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-architecture",
+      "target": "speech-to-speech-models-vs-pipelines",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "voice-agent-architecture",
+      "weight": 4,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "what-is-text-to-speech",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "voice-agents-telephony",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "voice-activity-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "endpoint-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "voice-agent-tool-calling",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-frameworks",
+      "target": "speech-to-speech-models-vs-pipelines",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "partial-vs-final-results",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "speech-to-speech-models-vs-pipelines",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-latency-budget",
+      "target": "turn-taking-barge-in",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "alphanumeric-transcription",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "voice-agent-architecture",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "voice-agent-frameworks",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agent-tool-calling",
+      "target": "testing-voice-agents",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "voice-agent-architecture",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "audio-formats-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "telephony-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "tts-audio-formats",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-agents-telephony",
+      "target": "turn-taking-barge-in",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "what-is-text-to-speech",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "what-is-voice-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "speech-to-speech-models-vs-pipelines",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "voice-ai-vs-speech-ai",
+      "target": "speech-recognition-vs-voice-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-cloning",
+      "target": "tts-voices",
+      "weight": 4,
+      "related": true
+    },
+    {
+      "source": "voice-cloning",
+      "target": "how-neural-tts-works",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "voice-cloning",
+      "target": "audio-watermarking-deepfakes",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "voice-cloning",
+      "target": "multilingual-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "voice-cloning",
+      "target": "evaluating-tts",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "endpoint-detection",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "voice-agent-latency-budget",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "turn-taking-barge-in",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "voice-agents-telephony",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "speech-to-speech-models-vs-pipelines",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-a-voice-agent",
+      "target": "voice-agent-architecture",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "how-speech-to-text-works",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "context-biasing",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "history-of-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "real-time-vs-async-transcription",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "partial-vs-final-results",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "streaming-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "what-is-a-voice-agent",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "speaker-diarization",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-recognition",
+      "target": "word-error-rate",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-translation",
+      "target": "cascaded-vs-end-to-end-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-translation",
+      "target": "speech-to-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-translation",
+      "target": "one-way-vs-two-way-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-translation",
+      "target": "real-time-speech-translation",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-speech-translation",
+      "target": "what-is-voice-ai",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "inverse-text-normalization",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "pronunciation-control-ssml",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "prosody",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "how-neural-tts-works",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "what-is-voice-ai",
+      "weight": 2,
+      "related": false
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "streaming-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "voice-cloning",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "evaluating-tts",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-text-to-speech",
+      "target": "tts-voices",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "what-is-speech-recognition",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "what-is-a-voice-agent",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "what-is-text-to-speech",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "voice-agent-latency-budget",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "endpoint-detection",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "alphanumeric-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "voice-ai-vs-speech-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "what-is-speech-translation",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "multilingual-speech-ai",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "what-is-voice-ai",
+      "target": "code-switching-speech-recognition",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "word-error-rate",
+      "target": "inverse-text-normalization",
+      "weight": 3,
+      "related": true
+    },
+    {
+      "source": "word-error-rate",
+      "target": "alphanumeric-transcription",
+      "weight": 1,
+      "related": false
+    },
+    {
+      "source": "word-error-rate",
+      "target": "asr-hallucinations",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "word-error-rate",
+      "target": "beyond-wer",
+      "weight": 2,
+      "related": true
+    },
+    {
+      "source": "word-error-rate",
+      "target": "what-is-speech-recognition",
+      "weight": 1,
+      "related": true
+    },
+    {
+      "source": "word-error-rate",
+      "target": "confidence-scores",
+      "weight": 1,
+      "related": true
+    }
+  ]
+}
