@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Snapshot consistency (graph <-> manifest)
+        run: python tools/check.py
+
       - name: Python syntax
         run: python -m compileall -q tools/
 

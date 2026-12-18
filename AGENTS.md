@@ -36,6 +36,7 @@ ruff check tools/                     # Lint (CI pinnt ruff==0.17.8)
 python -m compileall -q tools/        # Syntax
 pip-audit                             # Dependencies
 gitleaks git . && gitleaks dir .      # Secret-Scan (Historie + Arbeitsverzeichnis)
+python3 tools/check.py                # Konsistenz Graph <-> MANIFEST
 python3 tools/voicewiki.py sections   # Smoke-Test (offline)
 ```
 GitHub zusätzlich: CodeQL, Dependabot (Alerts + Updates), Secret Scanning + Push Protection.

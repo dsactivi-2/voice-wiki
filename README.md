@@ -63,7 +63,8 @@ Nach einem frischen `git clone` fehlt `data/pages/` (gitignored) — einmal
 - `SECURITY.md` — Meldeweg.
 
 **Prüfungen** (lokal und in CI, `.github/workflows/ci.yml`): `ruff` (Lint),
-`pip-audit` (Dependencies), `gitleaks` (Secret-Scan), Python-Syntax + Offline-Smoke-Test.
+`pip-audit` (Dependencies), `gitleaks` (Secret-Scan), `tools/check.py`
+(Konsistenz Graph ↔ MANIFEST), Python-Syntax + Offline-Smoke-Test.
 Auf GitHub zusätzlich aktiv: CodeQL, Dependabot, Secret Scanning + Push Protection.
 `main` ist per Ruleset geschützt (nur über PR).
 
