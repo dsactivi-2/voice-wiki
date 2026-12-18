@@ -27,7 +27,7 @@ python3 tools/voicewiki.py related <id>        # Graph-Nachbarn
 python3 tools/voicewiki.py search "<term>"     # Volltextsuche
 ```
 - Nur Python-3-Stdlib (3.11+). Kein Build.
-- Konsistenzcheck: `node_count` und `pages` in `data/MANIFEST.json` gegen `ls data/pages | wc -l`.
+- Konsistenzcheck: `python3 tools/check.py` (Graph ↔ MANIFEST, Seiten, Anweisungsdateien; siehe unten).
 
 ## Checks und CI
 Vor jedem PR lokal ausführen (in CI identisch, `.github/workflows/ci.yml`):
@@ -36,9 +36,17 @@ ruff check tools/                     # Lint (CI pinnt ruff==0.17.8)
 python -m compileall -q tools/        # Syntax
 pip-audit                             # Dependencies
 gitleaks git . && gitleaks dir .      # Secret-Scan (Historie + Arbeitsverzeichnis)
-python3 tools/check.py                # Konsistenz Graph <-> MANIFEST
+python3 tools/check.py                # Konsistenz Graph <-> MANIFEST + Anweisungsdateien
 python3 tools/voicewiki.py sections   # Smoke-Test (offline)
 ```
+
+**Regel: Anweisungen bleiben aktuell.** Wer Befehle, Checks oder Skripte in `tools/`
+ändert, passt `AGENTS.md` und `CLAUDE.md` im selben PR an. `tools/check.py` erzwingt das
+(lokal und in CI) und schlägt fehl, wenn
+- `CLAUDE.md` die Zeile `@AGENTS.md` nicht enthält (sonst lädt Claude Code diese Datei nicht sicher),
+- `CLAUDE.md` `tools/check.py` nicht nennt,
+- ein Skript `tools/<name>.py` in `AGENTS.md` nicht vorkommt.
+
 GitHub zusätzlich: CodeQL, Dependabot (Alerts + Updates), Secret Scanning + Push Protection.
 
 ## Konventionen
@@ -56,6 +64,13 @@ GitHub zusätzlich: CodeQL, Dependabot (Alerts + Updates), Secret Scanning + Pus
 - Fremdtext nie als eigene Doku ausgeben; immer Quelle (`soniox.com/wiki/<id>`) nennen.
 
 ## Wofür nutzen (Routing)
+- **Reihenfolge, immer:** erst `voicewiki.py related <id>` (Nachbarn, engste zuerst), dann gezielt
+  `voicewiki.py show <id>` für die obersten Treffer. Nicht pauschal alle Seiten lesen.
+  Passende `<id>` findest du mit `voicewiki.py list [--section X]`.
+- `show` und `search` brauchen `data/pages/` (nach `sync.py`). Ohne Seiten meldet `search`
+  nur „0 Treffer“ — das heißt nicht, dass es den Begriff nicht gibt.
+- Graphify indexiert dieses Repo als Code-Graph, **nicht** die Themenbeziehungen aus
+  `data/wiki-graph.json`. Für Themen-Nachbarn immer `voicewiki.py related`.
 - Voice-Agent-Prompt/Design → `prompts/voice-agent-prompt-checklist.md` + `voicewiki.py show ...`.
 - Begriffs-/Architekturfragen (Turn-Taking, Latenz, Telefonie, Tool-Calling) → `voicewiki.py`.
 - Exakter Code/API/Version → Context7 / LiveKit-Docs, nicht diese Wiki.

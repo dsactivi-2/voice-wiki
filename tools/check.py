@@ -5,6 +5,10 @@ Checks that the concept graph (data/wiki-graph.json) is well formed and that it
 matches data/MANIFEST.json. When data/pages/ is present (after tools/sync.py),
 it also checks that every concept has a page file.
 
+It also enforces that the agent instructions stay in sync with the tooling:
+CLAUDE.md must import AGENTS.md (a line "@AGENTS.md") and name tools/check.py,
+and every script tools/<name>.py must be mentioned in AGENTS.md.
+
 Exit code 0 = ok, 1 = problems found.
 """
 
@@ -18,6 +22,34 @@ DATA = ROOT / "data"
 GRAPH = DATA / "wiki-graph.json"
 MANIFEST = DATA / "MANIFEST.json"
 PAGES = DATA / "pages"
+TOOLS = ROOT / "tools"
+AGENTS_MD = ROOT / "AGENTS.md"
+CLAUDE_MD = ROOT / "CLAUDE.md"
+
+
+def check_instructions() -> list[str]:
+    """AGENTS.md / CLAUDE.md must reference the tooling (see 'Regel' in AGENTS.md)."""
+    errors: list[str] = []
+    for f in (AGENTS_MD, CLAUDE_MD):
+        if not f.is_file():
+            errors.append(f"{f.name} missing")
+    if errors:
+        return errors
+
+    agents = AGENTS_MD.read_text(encoding="utf-8")
+    claude = CLAUDE_MD.read_text(encoding="utf-8")
+
+    if "@AGENTS.md" not in {line.strip() for line in claude.splitlines()}:
+        errors.append("CLAUDE.md: line '@AGENTS.md' missing (Claude Code would not load AGENTS.md)")
+    if "tools/check.py" not in claude:
+        errors.append("CLAUDE.md: 'tools/check.py' not listed in the checks")
+
+    unmentioned = sorted(
+        f"tools/{p.name}" for p in TOOLS.glob("*.py") if f"tools/{p.name}" not in agents
+    )
+    if unmentioned:
+        errors.append(f"AGENTS.md does not mention: {', '.join(unmentioned)}")
+    return errors
 
 
 def main() -> int:
@@ -49,11 +81,13 @@ def main() -> int:
             if missing:
                 errors.append(f"{len(missing)} concepts without a page file (run tools/sync.py): {missing[:5]}")
 
+    errors.extend(check_instructions())
+
     if errors:
         for e in errors:
             print(f"FAIL: {e}")
         return 1
-    print(f"OK: {len(nodes)} nodes, {len(links)} links, manifest consistent")
+    print(f"OK: {len(nodes)} nodes, {len(links)} links, manifest consistent, instructions in sync")
     return 0
 
 
