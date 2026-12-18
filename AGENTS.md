@@ -8,6 +8,9 @@ Gilt nur in diesem Verzeichnis; übergeordnete Regeln stehen in `/Users/activi/A
 `origin` = <https://github.com/dsactivi-2/voice-wiki>. Dieses Repo ist öffentlich —
 daher niemals Fremdtext (`data/pages/`) oder Secrets pushen.
 
+Einstieg für Claude Code: `CLAUDE.md`. Übergabe, Stand und Entscheidungen: `HANDOVER.md`.
+`main` ist per Ruleset geschützt (PR-Pflicht, lineare Historie) — **kein Direkt-Push**.
+
 ## Was das ist (und was nicht)
 - **Ist:** nachschlagbarer Konzept-/Fehlermodi-Korpus, offline, mit Konzeptgraph.
 - **Ist nicht:** API-, Config- oder Versions-Doku. Für exakte LiveKit-/Provider-Signaturen
@@ -23,8 +26,19 @@ python3 tools/voicewiki.py show <id>           # Seite
 python3 tools/voicewiki.py related <id>        # Graph-Nachbarn
 python3 tools/voicewiki.py search "<term>"     # Volltextsuche
 ```
-- Nur Python-3-Stdlib (3.11+). Keine Test-Suite, kein Lint, kein Build definiert.
+- Nur Python-3-Stdlib (3.11+). Kein Build.
 - Konsistenzcheck: `node_count` und `pages` in `data/MANIFEST.json` gegen `ls data/pages | wc -l`.
+
+## Checks und CI
+Vor jedem PR lokal ausführen (in CI identisch, `.github/workflows/ci.yml`):
+```bash
+ruff check tools/                     # Lint (CI pinnt ruff==0.17.8)
+python -m compileall -q tools/        # Syntax
+pip-audit                             # Dependencies
+gitleaks git . && gitleaks dir .      # Secret-Scan (Historie + Arbeitsverzeichnis)
+python3 tools/voicewiki.py sections   # Smoke-Test (offline)
+```
+GitHub zusätzlich: CodeQL, Dependabot (Alerts + Updates), Secret Scanning + Push Protection.
 
 ## Konventionen
 - **Offline-first:** Nur `tools/sync.py` darf ins Netz. Alle Abfragen laufen über den lokalen Snapshot.
@@ -36,7 +50,8 @@ python3 tools/voicewiki.py search "<term>"     # Volltextsuche
 
 ## Sicherheit und Grenzen
 - Keine Secrets in Dateien oder Commits.
-- **Kein `git push`** ohne ausdrückliche Freigabe; Commits bleiben lokal.
+- **`main` ist geschützt:** Änderungen nur über einen Branch + PR (`gh pr merge --squash`),
+  kein Direkt-Push, kein Force-Push.
 - Fremdtext nie als eigene Doku ausgeben; immer Quelle (`soniox.com/wiki/<id>`) nennen.
 
 ## Wofür nutzen (Routing)

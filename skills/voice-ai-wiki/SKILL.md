@@ -49,6 +49,8 @@ python3 tools/voicewiki.py search "<term>"      # Volltext
 - `prompts/voice-agent-prompt-checklist.md` — Prompt-/Design-Checkliste (Voice Agents).
 - `prompts/stt-transcription-checklist.md` — STT-Auswahl- und Konfig-Checkliste.
 
-## Herkunft
-Soniox „Voice AI Wiki": <https://soniox.com/wiki> · Graph: `https://soniox.com/wiki-graph.json`.
-Stand und Hashes stehen in `data/MANIFEST.json`. Fremdtext wird nicht weitergegeben.
+## Projekt / Herkunft
+- Repo (public): <https://github.com/dsactivi-2/voice-wiki>. Für Agenten: `AGENTS.md`
+  (Befehle/Regeln), `HANDOVER.md` (Stand/Entscheidungen), `README.md` (Überblick).
+- Quelle: Soniox „Voice AI Wiki": <https://soniox.com/wiki> · Graph `https://soniox.com/wiki-graph.json`.
+- Stand und Hashes: `data/MANIFEST.json`. Fremdtext (`data/pages/`) wird nicht weitergegeben.
