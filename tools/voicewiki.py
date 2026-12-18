@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -108,11 +107,20 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Voice AI Wiki snapshot abfragen")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p = sub.add_parser("list"); p.add_argument("--section"); p.set_defaults(fn=cmd_list)
+    p = sub.add_parser("list")
+    p.add_argument("--section")
+    p.set_defaults(fn=cmd_list)
     sub.add_parser("sections").set_defaults(fn=cmd_sections)
-    p = sub.add_parser("show"); p.add_argument("id"); p.set_defaults(fn=cmd_show)
-    p = sub.add_parser("related"); p.add_argument("id"); p.set_defaults(fn=cmd_related)
-    p = sub.add_parser("search"); p.add_argument("term"); p.add_argument("--limit", type=int, default=10); p.set_defaults(fn=cmd_search)
+    p = sub.add_parser("show")
+    p.add_argument("id")
+    p.set_defaults(fn=cmd_show)
+    p = sub.add_parser("related")
+    p.add_argument("id")
+    p.set_defaults(fn=cmd_related)
+    p = sub.add_parser("search")
+    p.add_argument("term")
+    p.add_argument("--limit", type=int, default=10)
+    p.set_defaults(fn=cmd_search)
 
     args = ap.parse_args()
     g = load_graph()

@@ -7,3 +7,6 @@ data/pages/
 .DS_Store
 __pycache__/
 *.pyc
+
+# graphify Code-Graph (generiert)
+graphify-out/
