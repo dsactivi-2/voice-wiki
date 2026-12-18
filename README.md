@@ -53,6 +53,18 @@ python3 tools/voicewiki.py search "barge-in" --limit 5
 Nach einem frischen `git clone` fehlt `data/pages/` (gitignored) — einmal
 `python3 tools/sync.py` laufen lassen.
 
+## Für Agenten und Übergabe
+- `AGENTS.md` — verbindliche Anweisungen (Befehle, Konventionen, Grenzen).
+- `CLAUDE.md` — Einstieg für Claude Code (verweist auf `AGENTS.md`).
+- `HANDOVER.md` — Stand, Entscheidungen und wie man weitermacht.
+- `skills/voice-ai-wiki/SKILL.md` — die Skill (als Pi-Paket, `package.json`).
+- `SECURITY.md` — Meldeweg.
+
+**Prüfungen** (lokal und in CI, `.github/workflows/ci.yml`): `ruff` (Lint),
+`pip-audit` (Dependencies), `gitleaks` (Secret-Scan), Python-Syntax + Offline-Smoke-Test.
+Auf GitHub zusätzlich aktiv: CodeQL, Dependabot, Secret Scanning + Push Protection.
+`main` ist per Ruleset geschützt (nur über PR).
+
 ## Stand
 
 Abrufdatum und Zähler stehen in `data/MANIFEST.json`. Die Wiki-Seiten sind mit

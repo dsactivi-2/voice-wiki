@@ -10,3 +10,6 @@ __pycache__/
 
 # graphify Code-Graph (generiert)
 graphify-out/
+
+# Tooling-Caches
+.ruff_cache/
