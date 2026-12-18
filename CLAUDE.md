@@ -15,7 +15,7 @@ lädt `AGENTS.md` beim Start mit (Import, nicht entfernen; `tools/check.py` prü
 - **Frischer Clone:** zuerst `python3 tools/sync.py` (die Seiten sind gitignored).
 - **Konzeptgraph nutzen:** erst `python3 tools/voicewiki.py related <id>`, dann gezielt
   `show <id>` (Details unter „Routing“ in `AGENTS.md`).
-- **Checks vor dem PR:** `ruff check tools/`, `python -m compileall -q tools/`, `pip-audit`,
-  `gitleaks git .`, `python3 tools/check.py`.
+- **Checks vor dem PR:** `ruff check tools/ tests/`, `python -m compileall -q tools/`,
+  `pytest -q`, `pip-audit`, `gitleaks git .`, `python3 tools/check.py`.
 - **Regel:** Wer ein **Skript** in `tools/` hinzufügt oder umbenennt oder die Check-Liste
   ändert, aktualisiert `AGENTS.md` und `CLAUDE.md` im selben PR (prüft `tools/check.py`).

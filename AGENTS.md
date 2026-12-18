@@ -26,14 +26,15 @@ python3 tools/voicewiki.py show <id>           # Seite
 python3 tools/voicewiki.py related <id>        # Graph-Nachbarn
 python3 tools/voicewiki.py search "<term>"     # Volltextsuche
 ```
-- Nur Python-3-Stdlib (3.11+). Kein Build.
+- Nur Python-3-Stdlib (3.11+). Kein Build. Tests liegen in `tests/` (pytest).
 - Konsistenzcheck: `python3 tools/check.py` (Graph ↔ MANIFEST, Seiten-Abdeckung, Anweisungsdateien).
 
 ## Checks und CI
 Vor jedem PR lokal ausführen (in CI identisch, `.github/workflows/ci.yml`):
 ```bash
-ruff check tools/                     # Lint (CI pinnt ruff==0.17.8)
+ruff check tools/ tests/              # Lint (CI pinnt ruff==0.17.8)
 python -m compileall -q tools/        # Syntax
+pytest -q                             # Unit-Tests (check.py, voicewiki.py)
 pip-audit                             # Dependencies
 gitleaks git . && gitleaks dir .      # Secret-Scan (Historie + Arbeitsverzeichnis)
 python3 tools/check.py                # Konsistenz Graph <-> MANIFEST + Anweisungen

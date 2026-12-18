@@ -29,7 +29,12 @@ jobs:
       - name: Ruff (lint)
         run: |
           pip install --quiet ruff==0.17.8
-          ruff check tools/
+          ruff check tools/ tests/
+
+      - name: Tests (pytest)
+        run: |
+          pip install --quiet pytest
+          pytest -q
 
       - name: pip-audit (dependency audit)
         run: |
