@@ -1,0 +1,9 @@
+# Der Volltext der Wiki-Seiten ist fremder (Soniox) Inhalt.
+# Urheberrecht/Weiterverbreitung ist ungeklärt -> nur lokal halten, nicht committen.
+# Der Index (data/wiki-graph.json) und die Abruf-Skripte werden versioniert.
+data/pages/
+
+# Artefakte
+.DS_Store
+__pycache__/
+*.pyc

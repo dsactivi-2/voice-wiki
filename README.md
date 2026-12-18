@@ -1,0 +1,49 @@
+# voice-ai-wiki
+
+Lokaler, offline abfragbarer Snapshot der **Soniox „Voice AI Wiki"** — Konzeptgraph
+plus 65 Konzeptseiten zu Speech-to-Text, Text-to-Speech, Voice Agents, Speech
+Translation, Audio Intelligence und Grundlagen.
+
+**Zweck:** Fachlichkeit und Fehlermodi für den Entwurf und das Prompting von
+Voice-Agenten — nachschlagen und zitieren ohne Netz.
+
+**Nicht Zweck:** keine API- oder Versions-Doku. Für exakte LiveKit-/Provider-Signaturen
+Context7 bzw. die LiveKit-Docs nutzen.
+
+## Quelle und Attribution
+
+- Wiki: <https://soniox.com/wiki> · Graph: <https://soniox.com/wiki/graph>
+- Daten: <https://soniox.com/wiki-graph.json>, Seiten unter `https://soniox.com/wiki/<id>`
+- Inhalte stammen von Soniox („By the Soniox team"). Kein Lizenzhinweis gefunden;
+  Maßstab ist `robots.txt` (`Allow: /`, außer `/preview/`). **Der Volltext wird
+  deshalb nicht versioniert** (`data/pages/` ist in `.gitignore`).
+
+## Aufbau
+
+```
+tools/sync.py        Snapshot ziehen: Graph + alle Seiten -> data/pages/<id>.md
+tools/voicewiki.py   Offline-Abfrage (list/sections/show/related/search)
+data/wiki-graph.json Index (65 Knoten, 446 Kanten) - versioniert
+data/MANIFEST.json   Quelle, Abrufdatum, Zähler, Hashes
+data/pages/          Seiten-Volltext (lokal, gitignored)
+prompts/             abgeleitete Arbeitsmittel (z. B. Prompt-Checkliste)
+```
+
+## Nutzung
+
+```bash
+python3 tools/sync.py                 # Snapshot holen/aktualisieren (--force, --dry-run)
+python3 tools/voicewiki.py sections   # Abschnitte + Anzahl
+python3 tools/voicewiki.py list --section "Voice Agents"
+python3 tools/voicewiki.py show turn-taking-barge-in
+python3 tools/voicewiki.py related voice-agent-latency-budget
+python3 tools/voicewiki.py search "barge-in" --limit 5
+```
+
+Nach einem frischen `git clone` fehlt `data/pages/` (gitignored) — einmal
+`python3 tools/sync.py` laufen lassen.
+
+## Stand
+
+Abrufdatum und Zähler stehen in `data/MANIFEST.json`. Die Wiki-Seiten sind mit
+„Updated July 2, 2026" datiert; die Quelle kann sich jederzeit ändern.
