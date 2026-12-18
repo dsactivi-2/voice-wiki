@@ -38,6 +38,7 @@ data/MANIFEST.json   Quelle, Abrufdatum, Zähler, Hashes
 data/pages/          Seiten-Volltext (lokal, gitignored)
 prompts/             abgeleitete Arbeitsmittel (z. B. Prompt-Checkliste)
 skills/voice-ai-wiki/  die Skill (Pi-Paket, package.json)
+tests/                Unit-Tests (pytest) fuer tools/check.py und voicewiki.py
 .github/             CI (ci.yml) und Dependabot
 ```
 
@@ -63,8 +64,8 @@ Nach einem frischen `git clone` fehlt `data/pages/` (gitignored) — einmal
 - `SECURITY.md` — Meldeweg.
 
 **Prüfungen** (lokal und in CI, `.github/workflows/ci.yml`): `ruff` (Lint),
-`pip-audit` (Dependencies), `gitleaks` (Secret-Scan), `tools/check.py`
-(Konsistenz Graph ↔ MANIFEST), Python-Syntax + Offline-Smoke-Test.
+`pytest` (Unit-Tests), `pip-audit` (Dependencies), `gitleaks` (Secret-Scan),
+`tools/check.py` (Konsistenz Graph ↔ MANIFEST), Python-Syntax + Offline-Smoke-Test.
 Auf GitHub zusätzlich aktiv: CodeQL, Dependabot, Secret Scanning + Push Protection.
 `main` ist per Ruleset geschützt (nur über PR).
 
